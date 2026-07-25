@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mini RSS Fetcher
 
 A lightweight Flask web app that fetches the latest headlines from Hacker News RSS, stores them in a local SQLite database, and displays them in a clean UI.
@@ -91,3 +92,6 @@ python fetcher.py remove-feed 1
 The database `articles.db` consists of two tables:
 - `feeds`: Stores registered URLs and names.
 - `articles`: Stores feed items, linked to `feeds` via foreign keys with cascade-on-delete.
+=======
+
+>>>>>>> cc2512e2094ad77ccb8f733f416c43b8e8081ac2
